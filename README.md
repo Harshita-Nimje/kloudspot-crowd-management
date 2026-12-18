@@ -1,16 +1,47 @@
-# React + Vite
+# Crowd Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-time Crowd Management Dashboard built with **React and Vite** to monitor visitor activity, track occupancy, and analyze crowd movement across multiple locations.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application provides a centralized dashboard for monitoring crowd activity through real-time updates and analytics. It helps users track visitor footfall, understand occupancy patterns, monitor dwell time, and view entry-exit records across different sites.
 
-## React Compiler
+## Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Authentication:** Secure login with protected dashboard access.
+- **Live Occupancy Monitoring:** Track current occupancy and crowd distribution.
+- **Footfall Analytics:** Monitor visitor traffic and daily footfall trends.
+- **Dwell Time Analysis:** View average visitor dwell duration.
+- **Demographic Insights:** Visualize visitor demographics through interactive charts.
+- **Crowd Entry & Exit Tracking:** View visitor details, entry times, exit times, and dwell duration.
+- **Real-Time Updates:** Receive live crowd events and occupancy updates using Socket.IO.
+- **Site & Zone Monitoring:** Monitor crowd activity across different sites and zones.
+- **Responsive Dashboard:** Clean, interactive interface with intuitive navigation and data visualizations.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React 19, JavaScript, Vite
+- **Styling:** Tailwind CSS
+- **Routing:** React Router DOM
+- **API Integration:** Axios, REST APIs
+- **Real-Time Communication:** Socket.IO Client
+- **Charts & Visualization:** Recharts
+- **Icons:** Lucide React
+
+## Live Demo
+
+[View Live Application](#)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/Harshita-Nimje/kloudspot-crowd-management)
+
+## Author
+
+**Harshita Nimje**
+
+[GitHub](https://github.com/Harshita-Nimje)
+
+---
+
+*Built as a real-time crowd monitoring and analytics frontend using React, REST APIs, and Socket.IO.*
