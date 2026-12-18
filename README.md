@@ -30,7 +30,7 @@ The application provides a centralized dashboard for monitoring crowd activity t
 
 ## Live Demo
 
-[View Live Application](#)
+https://kloudspot-crowd-management-xi.vercel.app/
 
 ## GitHub Repository
 
